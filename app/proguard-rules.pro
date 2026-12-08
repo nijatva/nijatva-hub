@@ -1,0 +1,2 @@
+-keep class com.nijatva.hub.HubProviderImpl { *; }
+-keep class com.nijatva.hub.HubServiceImpl { *; }

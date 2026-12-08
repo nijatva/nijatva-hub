@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Hub app ka manifest.
+    INTERNET permission jaan-boojh kar nahi hai — hub sirf phone ke andar baat karta hai.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <permission
+        android:name="com.nijatva.hub.permission.ACCESS_HUB"
+        android:label="Nijatva hub access"
+        android:protectionLevel="signature" />
+
+    <uses-permission android:name="com.nijatva.hub.permission.ACCESS_HUB" />
+
+    <queries>
+        <package android:name="com.nijatva.notes" />
+        <package android:name="com.nijatva.files" />
+        <package android:name="com.nijatva.gallery" />
+        <package android:name="com.nijatva.camera" />
+        <package android:name="com.nijatva.launcher" />
+        <package android:name="com.nijatva.contacts" />
+        <package android:name="com.nijatva.messages" />
+        <package android:name="com.nijatva.dialer" />
+        <package android:name="com.nijatva.vault" />
+        <package android:name="com.nijatva.recorder" />
+        <package android:name="com.nijatva.music" />
+        <package android:name="com.nijatva.video" />
+    </queries>
+
+    <application>
+        <provider
+            android:name=".HubProviderImpl"
+            android:authorities="com.nijatva.hub"
+            android:exported="true"
+            android:grantUriPermissions="false"
+            android:permission="com.nijatva.hub.permission.ACCESS_HUB" />
+
+        <service
+            android:name=".HubServiceImpl"
+            android:exported="true"
+            android:permission="com.nijatva.hub.permission.ACCESS_HUB" />
+    </application>
+</manifest>

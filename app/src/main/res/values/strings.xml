@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nijatva</string>
+    <string name="search_hint">Apps, notes, files, photos</string>
+    <string name="empty_title">Kuch nahi mila</string>
+    <string name="empty_hint">Doosri Nijatva app kholein taaki uska data index ho jaye.</string>
+    <string name="status_title">HUB</string>
+    <string name="permission_label">Nijatva hub access</string>
+</resources>

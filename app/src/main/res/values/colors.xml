@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Values from nijatva-design tokens 1.1.0, AMOLED theme. -->
+<resources>
+    <color name="nj_bg">#000000</color>
+    <color name="nj_surface">#0E0E0E</color>
+    <color name="nj_surface_alt">#161616</color>
+    <color name="nj_border">#242424</color>
+    <color name="nj_text">#F2F2F2</color>
+    <color name="nj_text_muted">#9E9E9E</color>
+    <color name="nj_accent">#C2664B</color>
+    <color name="nj_danger">#D9534F</color>
+</resources>
